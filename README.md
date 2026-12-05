@@ -6,7 +6,7 @@ I'm a Senior Software Engineer with 10 years of experience building software at 
 - ☁️ Background in distributed systems, cloud infrastructure and enterprise integrations
 - 🤖 Building with LLMs, RAG pipelines and MCP with a focus on production-grade AI apps and agentic workflows
 
-🌐 [saadel.pages.dev](https://saadel.pages.dev/) · 💼 [LinkedIn](https://linkedin.com/in/saadel)
+🌐 [saadel.dev](https://saadel.dev/) · 💼 [LinkedIn](https://linkedin.com/in/saadel)
 
 ## Tech
 
